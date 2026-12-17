@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+
+<html lang="sr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bleja</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="pozadina-bleja">
+
+<div class="bleja-kutija">
+
+<h1 class="kadcemo">KAD CEMO DA BLEJIMO?</h1>
+
+
+
+<div class="bleja-opcije">
+
+<button type="button" class="opcija-dugme" onclick="prikaziOdgovor('tako sam i mislila')">danas🥰</button>
+
+<button type="button" class="opcija-dugme" onclick="prikaziOdgovor('od 12 do 1???')">ovaj vikend😉</button>
+
+<button type="button" class="opcija-dugme" onclick="prikaziOdgovor('svakako nisam ni htela🖕🏿')">nikad☹️</button>
+
+</div>
+
+
+
+<p id="rezultat-bleja" class="bleja-rezultat"></p>
+
+
+
+<img src="slika/miss.png" alt="Missing you" class="bleja-slika">
+
+
+
+<a href="galerija.html" class="skroznazad">klikni ovde za jos nestooo</a>
+
+<a href="index.html" class="skroznazad">⌂ vrati se na početak</a>
+
+</div>
+
+
+
+<script>
+
+function prikaziOdgovor(poruka) {
+
+document.getElementById("rezultat-bleja").innerText = poruka;
+
+}
+
+</script>
+
+</body>
+
+</html>
